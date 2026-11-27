@@ -13,3 +13,5 @@
 `*#*#426#*#*` : Google Play Services diagnostics
 
 `*#*#6485#*#*` : Battery Health
+
+`*#*#284#*#*` : Bug Report
