@@ -1,0 +1,1 @@
+pip freeze | cut -d '=' -f1 | xargs -r -n1 pip install --upgrade
