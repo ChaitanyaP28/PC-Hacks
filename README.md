@@ -2,18 +2,20 @@
 
 ## [Index](README.md)
 
-### [Linux](linux.md)
+### [1. Android](android.md)
 
-### [Windows](windows.md)
+### [2. Browser](browser.md)
 
-### [GIT](git.md)
+### [3. Common Issues](common-issues.md)
 
-### [Browser](browser.md)
+### [4. Git](git.md)
 
-### [Raspberry Pi](raspberrypi.md)
+### [5. Linux](linux.md)
 
-### [Android](android.md)
+### [6. Pip](pip.md)
 
-### [Websites](websites.md)
+### [7. Raspberry Pi](raspberrypi.md)
 
-### [Pip](pip.md)
+### [8. Websites](websites.md)
+
+### [9. Windows](windows.md)
