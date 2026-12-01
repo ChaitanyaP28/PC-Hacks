@@ -1,4 +1,4 @@
-#Common-Issues
+# Common-Issues
 
 ## Disable Fan Boost in Alienware 16 Laptops
 
