@@ -16,6 +16,8 @@
 
 ### [7. Raspberry Pi](raspberrypi.md)
 
-### [8. Websites](websites.md)
+### [8. Web Extensions](web-extensions.md)
 
-### [9. Windows](windows.md)
+### [9. Websites](websites.md)
+
+### [10. Windows](windows.md)
