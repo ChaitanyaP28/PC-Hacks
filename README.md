@@ -10,14 +10,16 @@
 
 ### [4. Git](git.md)
 
-### [5. Linux](linux.md)
+### [5. Install Linux](install.md)
 
-### [6. Pip](pip.md)
+### [6. Linux](linux.md)
 
-### [7. Raspberry Pi](raspberrypi.md)
+### [7. Pip](pip.md)
 
-### [8. Web Extensions](web-extensions.md)
+### [8. Raspberry Pi](raspberrypi.md)
 
-### [9. Websites](websites.md)
+### [9. Web Extensions](web-extensions.md)
 
-### [10. Windows](windows.md)
+### [10. Websites](websites.md)
+
+### [11. Windows](windows.md)
