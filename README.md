@@ -18,8 +18,10 @@
 
 ### [8. Raspberry Pi](raspberrypi.md)
 
-### [9. Web Extensions](web-extensions.md)
+### [9. USRP](usrp.md)
 
-### [10. Websites](websites.md)
+### [10. Web Extensions](web-extensions.md)
 
-### [11. Windows](windows.md)
+### [11. Websites](websites.md)
+
+### [12. Windows](windows.md)
