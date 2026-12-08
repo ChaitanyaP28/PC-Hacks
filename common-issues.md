@@ -12,3 +12,9 @@ cat /sys/class/hwmon/hwmon5/fan{1,2}_boost
 ```bash
 watch -n 2 'cat /sys/firmware/acpi/platform_profile; sensors | grep -E "CPU Fan|GPU Fan|Package id"'
 ```
+
+## Issues with Brightness in Alienware 16 Laptops
+
+Settings > Display: `Scaling for Built-In Scaling for Legacy Apps`
+
+Turn it Off and Again Turn it Back On
