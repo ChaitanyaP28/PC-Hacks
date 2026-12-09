@@ -18,3 +18,9 @@ watch -n 2 'cat /sys/firmware/acpi/platform_profile; sensors | grep -E "CPU Fan|
 Settings > Display: `Scaling for Built-In Scaling for Legacy Apps`
 
 Turn it Off and Again Turn it Back On
+
+## Mission Planner Scaling issues on Alienware 16 Laptops
+
+Settings > Display: `Scaling for Built-In Scaling for Legacy Apps`
+
+Turn it on
