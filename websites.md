@@ -1,5 +1,5 @@
 # Websites
 
 ### 1. Humanizer
-- [StealthWriter](https://stealthwriter.ai/)
-- [Quillbot](https://quillbot.com/)
+- [1. StealthWriter](https://stealthwriter.ai/)
+- [2. Quillbot](https://quillbot.com/)
