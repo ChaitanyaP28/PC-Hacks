@@ -191,5 +191,21 @@ ssh -X
 nproc
 ```
 
+## List USB devices connected
+```bash
+lsusb
+```
+
+## List all Devices and Partions
+```bash
+lsblk
+```
+
+## Disks and Space
+```bash
+df -h
+```
+
+
 
 
